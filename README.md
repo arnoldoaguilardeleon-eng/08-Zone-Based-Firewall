@@ -209,4 +209,4 @@ Aprendizaje aplicado de un lab anterior (Enterprise DMZ & Firewall Lab): una ACL
 - Diseño de políticas de firewall por tipo de protocolo, no solo por IP
 
 ## Archivo Packet Tracer
-[Descargar proyecto (.pkt)](Zone-Based-Firewall-Lab.pkt)
+[Descargar proyecto (.pkt)](ZBF.pkt)
